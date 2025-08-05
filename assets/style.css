@@ -1,0 +1,188 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header */
+.header-container {
+    text-align: left;
+    background: none;
+    color: #00274D;
+    padding: 10px 10px;  /* Reduced vertical padding */
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Navigation Bar */
+.navbar {
+    background: linear-gradient(to right, #00274D, #004C99);
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 15px;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #0055CC;
+    border-radius: 5px;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: left;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* KPI Section */
+kpi-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px auto;
+    width: 85%;
+    gap: 20px;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: white;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 30%;
+    border-left: 4px solid #007bff;
+}
+
+.kpi-value {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0056b3;
+}
+
+/* Business Impact Section */
+.impact-section {
+    margin: 10px auto;
+    width: 85%;
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.impact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.impact-card {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 4px;
+    width: 30%;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.impact-value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* Chart and Confusion Matrix */
+.chart-container, .conf-matrix-container {
+    margin-bottom: 20px;
+}
+
+/* Prediction Output Box */
+.output-box {
+    text-align: left;
+    font-size: 18px;
+    font-weight: bold;
+    color: #0056b3;
+    margin-top: 10px;
+}
+
+/* Forms */
+.input-section {
+    margin-bottom: 15px;
+}
+
+.input-label {
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Inputs & Dropdowns */
+.dropdown, .input-box {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #f9f9f9;
+}
+
+/* Add spacing between input fields */
+.input-group {
+    margin-bottom: 15px;
+}
+
+/* Update Business Impact Button */
+.update-button {
+    background: #0056b3;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 3px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.update-button:hover {
+    background: #003d7a;
+}
+
+/* Sliders */
+.slider {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Prediction Button */
+.predict-button {
+    background: #0056b3;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 3px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.predict-button:hover {
+    background: #003d7a;
+}
